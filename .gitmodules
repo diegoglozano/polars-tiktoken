@@ -1,0 +1,3 @@
+[submodule "external/tiktoken"]
+	path = external/tiktoken
+	url = https://github.com/openai/tiktoken
